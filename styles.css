@@ -43,6 +43,24 @@ h1 em{font-size:1.12em;letter-spacing:-.035em}
 .mobile-role{display:none}
 .featured{grid-column:span 5;background:var(--ink);color:var(--white);padding:2.5rem;gap:1.2rem;position:relative;isolation:isolate}
 .featured::before{content:'';position:absolute;inset-block-start:0;inset-inline-end:0;inline-size:7rem;block-size:7rem;border-end-start-radius:100%;background:rgb(170 74 48 / .075);pointer-events:none;z-index:-1}
+.projects{gap:1.25rem}
+.projects-heading>.eyebrow{color:var(--pale);margin-block-end:.45rem}
+.projects-heading h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.035em;font-weight:500}
+.project-list{list-style:none;padding:0;margin:0}
+.project-list>li+li{border-block-start:1px solid rgb(255 255 255 / .13)}
+.project-row{position:relative;padding-block:1rem}
+.project-list>li:first-child .project-row{padding-block-start:0}
+.project-list>li:last-child .project-row{padding-block-end:0}
+.project-meta{display:flex;gap:.6rem;color:var(--pale);font-size:.75rem;letter-spacing:.045em;margin-block-end:.35rem}
+.project-meta>span:first-child{font-variant-numeric:tabular-nums;opacity:.8}
+.project-row h3{font-size:1.125rem;font-weight:500;line-height:1.4;letter-spacing:-.015em}
+.project-row h3 a{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;text-decoration:none}
+.project-row h3 a::after{content:'';position:absolute;inset:0;border-radius:.35rem}
+.project-row h3 a:hover{color:var(--pale)}
+.project-row h3 a:focus-visible{outline:none}
+.project-row:has(a:focus-visible){outline:2px solid var(--pale);outline-offset:5px;border-radius:.35rem}
+.project-row h3 a>span[aria-hidden]{color:var(--pale);font-size:1.2rem}
+.project-row>p:last-child{font-size:.875rem;line-height:1.5;color:var(--pale);margin-block-start:.35rem;max-inline-size:44ch}
 .tile-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .tile-top h2{font-size:1.5rem;letter-spacing:-.025em;font-weight:500}
 .badge{flex-shrink:0;background:rgb(255 255 255 / .09);border-radius:.2rem;padding:.25rem .5rem;color:var(--pale);font-size:.75rem;letter-spacing:.08em}

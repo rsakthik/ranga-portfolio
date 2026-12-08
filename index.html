@@ -21,7 +21,7 @@
     <p class="header-role">Forward Deployed Engineer <span aria-hidden="true">/</span> Solutions Architect</p>
     <nav aria-label="Primary">
       <a href="#selected-work">Work</a>
-      <a class="nav-resume" href="./assets/resume.pdf" download="Rangarajan-Sakthikumar-Resume.pdf">Resume</a>
+      <a class="nav-resume" href="./assets/resume.pdf?v=7b81363d3c1a" download="Rangarajan-Sakthikumar-FDE-Resume.pdf">Resume</a>
       <a class="linkedin" href="https://www.linkedin.com/in/ranga21/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
     </nav>
   </header>
@@ -46,18 +46,33 @@
         </div>
       </section>
 
-      <section class="tile featured" aria-labelledby="itad-heading">
-        <div class="tile-top"><h2 id="itad-heading">AI-assisted ITAD</h2><span class="badge">MVP</span></div>
-        <p class="feature-copy">Two modules combining historical purchase records with current online comparisons to support buying and selling decisions.</p>
-        <ul class="stack" aria-label="Tools used"><li>FastAPI</li><li>Supabase</li><li>Claude Code</li><li>PostHog</li></ul>
-        <div class="module-map" role="group" aria-label="The two ITAD modules">
-          <p class="map-caption">Two connected modules</p>
-          <div class="modules">
-            <div class="module"><h3>Purchase bidding</h3><p>Purchase history + market comparisons</p><strong>Recommended bid range</strong></div>
-            <div class="module"><h3>Resale pricing</h3><p>Current online price comparisons</p><strong>Estimated selling price</strong></div>
-          </div>
+      <section class="tile featured projects" aria-labelledby="projects-heading">
+        <div class="projects-heading">
+          <p class="eyebrow">Selected builds</p>
+          <h2 id="projects-heading">Products &amp; projects.</h2>
         </div>
-        <a class="text-link light-link" href="#itad-story">Read the project notes</a>
+        <ol class="project-list">
+          <li><article class="project-row">
+            <p class="project-meta"><span aria-hidden="true">01</span><span>Live product</span></p>
+            <h3><a href="https://innovitations.com/" target="_blank" rel="noopener noreferrer">Innovitations.com<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+            <p>Animated invitations with music, event details, and easy RSVPs.</p>
+          </article></li>
+          <li><article class="project-row">
+            <p class="project-meta"><span aria-hidden="true">02</span><span>In development</span></p>
+            <h3><a href="https://qubit-us.com/wecarevets/" target="_blank" rel="noopener noreferrer">WeCareVets<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+            <p>Career pathways, practical resources, and community support for veterans and families.</p>
+          </article></li>
+          <li><article class="project-row">
+            <p class="project-meta"><span aria-hidden="true">03</span><span>In development</span></p>
+            <h3><a href="https://qubit-us.com/formfidence/" target="_blank" rel="noopener noreferrer">Formfidence<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+            <p>A private workspace for preparing and reviewing immigration and benefits forms.</p>
+          </article></li>
+          <li><article class="project-row">
+            <p class="project-meta"><span aria-hidden="true">04</span><span>Enterprise AI</span></p>
+            <h3><a href="#itad-story">AI-assisted ITAD<span aria-hidden="true">↘</span></a></h3>
+            <p>Evidence-backed bid ranges and resale estimates for IT equipment.</p>
+          </article></li>
+        </ol>
       </section>
 
       <section class="tile impact" aria-labelledby="impact-heading">
@@ -87,10 +102,10 @@
       <div class="notes-heading"><h2 id="selected-work">A closer <em>look.</em></h2><p>The context, the work, and the lessons behind it.</p></div>
 
       <details class="story" id="itad-story">
-        <summary><span class="story-type">AI application · MVP</span><span>ITAD: better buying and selling decisions</span></summary>
+        <summary><span class="story-type">AI application · ITAD</span><span>ITAD: better buying and selling decisions</span></summary>
         <div class="story-body">
           <div><h3>The business problem</h3><p>IT asset disposition teams need to decide what to pay for equipment, then what to sell it for. Both decisions require researching comparable equipment, interpreting historical records, and accounting for costs and condition.</p></div>
-          <div><h3>What I built</h3><p>I architected and developed an AI-assisted MVP using Claude Code, FastAPI, and Supabase. The bidding module combined a domain knowledge base and historical purchase records through RAG with current market comparisons to recommend minimum and maximum bid values. The resale module researched online price comparisons to estimate selling values.</p></div>
+          <div><h3>What I built</h3><p>I architected and developed an AI-assisted valuation and bidding platform using Claude Code, FastAPI, and Supabase. The bidding module combined a domain knowledge base and historical purchase records through RAG with current market comparisons to recommend minimum and maximum bid values. The resale module researched online price comparisons to estimate selling values.</p></div>
           <div><h3>Observability and review</h3><p>I used PostHog for observability to understand workflow behavior and investigate unexpected recommendations. Source relevance, calculation checks, and human review were central to assessing the recommendations.</p></div>
           <div><h3>What broke early</h3><p>Missing refurbishment costs were silently treated as zero. That overstated profitability and pushed recommended bids too high—a useful reminder that an unknown cost needs explicit handling rather than a convenient default.</p></div>
         </div>
@@ -108,12 +123,12 @@
           <div><p class="career-date">November 2023 – May 2025</p><h3>Fannie Mae</h3><p class="career-role">Senior Analyst / Solutions Architecture &amp; Product Delivery · via Cloud One</p><p>Technology workstream coordination, feature delivery, cross-team dependencies, information architecture, and evaluation of agentic AI opportunities.</p></div>
           <div><p class="career-date">December 2020 – September 2023</p><h3>HRSA</h3><p class="career-role">Senior Atlassian Administrator / Cloud &amp; Automation Lead · via Cloud One</p><p>Team leadership, platform operations, Jira and Confluence governance, migration planning, automation, and infrastructure optimization.</p></div>
           <div><p class="career-date">Earlier experience</p><h3>HP, Lexmark &amp; healthcare technology</h3><p>Solutions architecture, technical consulting and pre-sales, cloud modernization, enterprise content management, infrastructure consolidation, and business-to-development delivery.</p></div>
-          <a class="button" href="./assets/resume.pdf" download="Rangarajan-Sakthikumar-Resume.pdf">Download the full resume <span class="file-type">PDF</span></a>
+          <a class="button" href="./assets/resume.pdf?v=7b81363d3c1a" download="Rangarajan-Sakthikumar-FDE-Resume.pdf">Download the full resume <span class="file-type">PDF</span></a>
         </div>
       </details>
     </section>
   </main>
 
-  <footer class="site-footer wrap"><p>© 2026 Rangarajan Sakthikumar <span>Atlanta, Georgia</span></p><div><a href="mailto:rangarajan.sakthikumar@outlook.com">Email</a><a href="https://www.linkedin.com/in/ranga21/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a><a href="./assets/resume.pdf" download="Rangarajan-Sakthikumar-Resume.pdf">Resume</a></div></footer>
+  <footer class="site-footer wrap"><p>© 2026 Rangarajan Sakthikumar <span>Atlanta, Georgia</span></p><div><a href="mailto:rangarajan.sakthikumar@outlook.com">Email</a><a href="https://www.linkedin.com/in/ranga21/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a><a href="./assets/resume.pdf?v=7b81363d3c1a" download="Rangarajan-Sakthikumar-FDE-Resume.pdf">Resume</a></div></footer>
 </body>
 </html>
