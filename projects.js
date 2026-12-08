@@ -24,3 +24,14 @@ if (projectFilters && projectList && projectCount && projectResults) {
     }
   });
 }
+
+// Older browsers retain the same one-open-at-a-time behavior as native details groups.
+if (!Object.hasOwn(HTMLDetailsElement.prototype, 'name')) {
+  document.addEventListener('toggle', (event) => {
+    const details = event.target;
+    if (!details.matches('.expertise-detail') || !details.open) return;
+    for (const other of document.querySelectorAll('.expertise-detail[open]')) {
+      if (other !== details) other.open = false;
+    }
+  }, { capture: true });
+}
