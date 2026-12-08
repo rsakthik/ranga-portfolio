@@ -29,6 +29,10 @@ svg{inline-size:1.2rem;block-size:1.2rem;fill:none;stroke:currentColor;stroke-wi
 .copper{color:var(--copper)}
 .intro{grid-column:span 7;padding:3rem;gap:3.5rem;min-block-size:30rem}
 .intro .eyebrow{font-size:.875rem;color:var(--muted);letter-spacing:.045em;margin-block-end:1.3rem}
+.intro-identity{display:flex;align-items:center;gap:1.1rem;margin-block-end:1.75rem}
+.intro-identity .eyebrow{margin:0;max-inline-size:14rem}
+.bio-portrait{display:block;flex:0 0 5.5rem;inline-size:5.5rem;aspect-ratio:1}
+.bio-portrait img{display:block;inline-size:100%;block-size:auto;aspect-ratio:1;object-fit:cover;border-radius:1.1rem;border:1px solid var(--line)}
 h1{font-size:clamp(2.5rem,1.5rem + 2.8vw,4rem);font-weight:500;line-height:1.04;letter-spacing:-.05em}
 h1 em{font-size:1.12em;letter-spacing:-.035em}
 .intro-copy{font-size:clamp(1.05rem,.9rem + .25vw,1.25rem);line-height:1.5;color:var(--muted);max-inline-size:36rem}
@@ -120,4 +124,5 @@ summary>span:last-child{font-size:1.0625rem;font-weight:500}
 @media(max-width:800px){.mobile-role{display:block;font-size:.9375rem;color:var(--muted);margin-block-start:1rem}}
 @media(max-width:600px){.site-header{flex-wrap:wrap;padding-block:.6rem}.site-header nav{flex-wrap:wrap}.site-header nav .nav-resume{display:inline}.site-header nav a{font-size:.875rem}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){.intro-identity{gap:1rem;margin-block-end:1.5rem}.bio-portrait{flex-basis:4.5rem;inline-size:4.5rem}.intro-identity .eyebrow{margin:0;max-inline-size:12rem}}
 @media print{body{background:white}.site-header nav,.intro-actions,.contact,.site-footer,.skip-link{display:none}.wrap{padding:0;max-inline-size:none}.bento{display:block}.tile{break-inside:avoid;box-shadow:none;margin-block-end:1rem;border:1px solid #bbb}.featured{background:white;color:#222}.featured p,.featured h2,.featured h3,.module strong{color:#222}.stack,.module-map{display:none}.story{break-inside:avoid}.work-notes{padding-block-start:1rem}}
