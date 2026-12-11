@@ -116,6 +116,7 @@ h1 em{font-size:1.12em;letter-spacing:-.035em}
 .experience-companies{min-inline-size:0;flex:1}
 .experience-companies ul{display:flex;flex-wrap:wrap;gap:.9rem 1.75rem;font-size:1.0625rem;font-weight:500;margin-block-end:1.2rem}
 .experience-companies .text-link{display:inline-block;margin-block-start:.7rem}
+.experience-links{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.25rem}
 .caption{font-size:.75rem;line-height:1.6;color:var(--muted)}
 .nonprofit{grid-column:span 4;gap:1rem}
 .nonprofit h2{font-size:1.25rem;font-weight:500;letter-spacing:-.025em;line-height:1.35}
